@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>校園記帳 - CampusHub</title>
+  <link rel="stylesheet" href="Main.css" />
+</head>
+<body data-page="money">
+  <header class="navbar">
+    <a href="Main.html" class="brand">🎓 CampusHub 校園管家</a>
+    <nav class="nav-links">
+      <a href="Main.html" class="">首頁</a>
+      <a href="class.html" class="">課表成績</a>
+      <a href="money.html" class="active">校園記帳</a>
+      <a href="time.html" class="">時間待辦</a>
+      <a href="project.html" class="">專題簡報</a>
+      <span id="user-badge" style="font-size:0.8rem;opacity:0.8;margin:0 0.4rem;"></span>
+      <button id="theme-btn" class="btn btn-outline" type="button">🌙 切換深色</button>
+      <button id="logout-btn" class="btn btn-danger" type="button">登出</button>
+    </nav>
+  </header>
+  <main class="container">
+          <div class="card">
+            <h2 style="margin-bottom:1rem;">💰 校園記帳本</h2>
+            <form id="money-form" class="form-row">
+              <select id="m-type"><option value="expense">支出</option><option value="income">收入</option></select>
+              <input id="m-cat" placeholder="分類（例：飲食）" value="飲食" required />
+              <input id="m-note" placeholder="說明" required />
+              <input id="m-amt" type="number" placeholder="金額" required />
+              <button class="btn" type="submit">＋ 記一筆</button>
+            </form>
+            <table><thead><tr><th>日期</th><th>分類</th><th>說明</th><th>金額</th><th>操作</th></tr></thead><tbody id="money-tbody"></tbody></table>
+          </div>
+        </main>
+  <script src="Main.js"></script>
+</body>
+</html>

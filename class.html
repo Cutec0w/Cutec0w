@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>課表成績 - CampusHub</title>
+  <link rel="stylesheet" href="Main.css" />
+</head>
+<body data-page="class">
+  <header class="navbar">
+    <a href="Main.html" class="brand">🎓 CampusHub 校園管家</a>
+    <nav class="nav-links">
+      <a href="Main.html" class="">首頁</a>
+      <a href="class.html" class="active">課表成績</a>
+      <a href="money.html" class="">校園記帳</a>
+      <a href="time.html" class="">時間待辦</a>
+      <a href="project.html" class="">專題簡報</a>
+      <span id="user-badge" style="font-size:0.8rem;opacity:0.8;margin:0 0.4rem;"></span>
+      <button id="theme-btn" class="btn btn-outline" type="button">🌙 切換深色</button>
+      <button id="logout-btn" class="btn btn-danger" type="button">登出</button>
+    </nav>
+  </header>
+  <main class="container">
+          <div class="card">
+            <h2 style="margin-bottom:1rem;">📚 課表與成績管理</h2>
+            <form id="class-form" class="form-row">
+              <input id="c-name" placeholder="課程名稱" required />
+              <input id="c-time" placeholder="上課時間" required />
+              <input id="c-cr" type="number" placeholder="學分" value="3" required />
+              <input id="c-sc" type="number" placeholder="分數" value="90" required />
+              <button class="btn" type="submit">＋ 新增課程</button>
+            </form>
+            <table><thead><tr><th>課程</th><th>時間</th><th>學分</th><th>分數</th><th>操作</th></tr></thead><tbody id="class-tbody"></tbody></table>
+          </div>
+        </main>
+  <script src="Main.js"></script>
+</body>
+</html>

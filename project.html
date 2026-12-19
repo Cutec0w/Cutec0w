@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>專題簡報 - CampusHub</title>
+  <link rel="stylesheet" href="Main.css" />
+</head>
+<body data-page="project">
+  <header class="navbar">
+    <a href="Main.html" class="brand">🎓 CampusHub 校園管家</a>
+    <nav class="nav-links">
+      <a href="Main.html" class="">首頁</a>
+      <a href="class.html" class="">課表成績</a>
+      <a href="money.html" class="">校園記帳</a>
+      <a href="time.html" class="">時間待辦</a>
+      <a href="project.html" class="active">專題簡報</a>
+      <span id="user-badge" style="font-size:0.8rem;opacity:0.8;margin:0 0.4rem;"></span>
+      <button id="theme-btn" class="btn btn-outline" type="button">🌙 切換深色</button>
+      <button id="logout-btn" class="btn btn-danger" type="button">登出</button>
+    </nav>
+  </header>
+  <main class="container">
+          <div class="card">
+            <span style="font-size:0.8rem;font-weight:700;color:var(--primary);">01 / 創作概念</span>
+            <h2 style="margin:0.4rem 0 0.8rem;">為什麼打造 CampusHub 校園智慧管家？</h2>
+            <ul style="padding-left:1.2rem;"><li style="margin-bottom:0.4rem;">痛點觀察：學生日常需同時使用多個 App 查詢課表成績、記帳與規劃讀書時間，資料分散不易管理。</li><li style="margin-bottom:0.4rem;">核心理念：以輕量網頁架構整合校園生活四大需求，並透過多帳號機制保護個人資料獨立性。</li><li style="margin-bottom:0.4rem;">視覺體驗：提供「白底黑字」高對比淺色模式，以及「科技網格＋紫色玻璃外框」深色模式，兼顧日間閱讀與夜間護眼。</li></ul>
+          </div>
+        
+          <div class="card">
+            <span style="font-size:0.8rem;font-weight:700;color:var(--primary);">02 / 系統架構</span>
+            <h2 style="margin:0.4rem 0 0.8rem;">模組化多頁面與 Menory 資料架構</h2>
+            <ul style="padding-left:1.2rem;"><li style="margin-bottom:0.4rem;">入口認證層：系統以 login.html 作為起始頁面，完成帳號驗證或註冊後方可進入主系統。</li><li style="margin-bottom:0.4rem;">前端表現層：由 Main.html、class.html、money.html、time.html、project.html 組成，全面套用共用 Main.css。</li><li style="margin-bottom:0.4rem;">資料記憶層（Menory）：由 Main.js 統一讀寫各帳號專屬資料庫與 Menory/data.json，並支援一鍵打包部署 GitHub Pages。</li></ul>
+          </div>
+        
+          <div class="card">
+            <span style="font-size:0.8rem;font-weight:700;color:var(--primary);">03 / 系統介面</span>
+            <h2 style="margin:0.4rem 0 0.8rem;">響應式跨裝置介面與雙主題設計</h2>
+            <ul style="padding-left:1.2rem;"><li style="margin-bottom:0.4rem;">響應式排版（RWD）：桌機採用左側固定導覽欄，手機自動切換為頂部狀態列與底部 6 鍵導覽列。</li><li style="margin-bottom:0.4rem;">雙主題面板：一鍵切換淺色（白底黑字）與深色（科技網格背景搭配紫色 Glassmorphism 玻璃外框）。</li><li style="margin-bottom:0.4rem;">無干擾回饋：全面以自訂 Toast 通知與 Modal 確認視窗取代傳統瀏覽器彈窗，提升互動質感。</li></ul>
+          </div>
+        
+          <div class="card">
+            <span style="font-size:0.8rem;font-weight:700;color:var(--primary);">04 / 功能介紹</span>
+            <h2 style="margin:0.4rem 0 0.8rem;">五大核心模組一次到位</h2>
+            <ul style="padding-left:1.2rem;"><li style="margin-bottom:0.4rem;">帳號登入（login.html）：支援註冊新帳號與切換帳號，不同帳號擁有完全獨立的數據紀錄。</li><li style="margin-bottom:0.4rem;">課表與成績（class.html）：記錄課程時間與學分分數，自動計算加權平均與 GPA。</li><li style="margin-bottom:0.4rem;">校園記帳（money.html）：設定每月生活費預算，即時計算收支結餘與預算進度條。</li><li style="margin-bottom:0.4rem;">時間管理（time.html）：內建 25/5 分鐘番茄鐘計時器與校園待辦事項追蹤。</li></ul>
+          </div>
+        
+          <div class="card">
+            <span style="font-size:0.8rem;font-weight:700;color:var(--primary);">05 / 心得分享</span>
+            <h2 style="margin:0.4rem 0 0.8rem;">開發歷程、挑戰克服與未來展望</h2>
+            <ul style="padding-left:1.2rem;"><li style="margin-bottom:0.4rem;">技術收穫：深入實作前端資料狀態管理、多帳號隔離設計、響應式 CSS 玻璃擬態與前端 ZIP 動態打包技術。</li><li style="margin-bottom:0.4rem;">問題排除：在開發過程中解決了深色模式樣式覆蓋與 HTML 腳本標籤跳脫問題，讓系統運作更穩定。</li><li style="margin-bottom:0.4rem;">未來展望：未來可串接雲端資料庫（如 Firebase / Supabase）實現跨裝置即時同步與行事曆匯出功能。</li></ul>
+          </div>
+        </main>
+  <script src="Main.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>帳號登入 - CampusHub</title>
+  <link rel="stylesheet" href="Main.css" />
+</head>
+<body data-page="login">
+  <div style="position:fixed;top:1rem;right:1rem;">
+    <button id="theme-btn" class="btn btn-outline" type="button">🌙 切換深色</button>
+  </div>
+  <div class="login-wrap">
+    <div class="card login-card">
+      <h1 style="text-align:center;margin-bottom:0.4rem;">🎓 CampusHub</h1>
+      <p style="text-align:center;font-size:0.85rem;color:var(--muted);margin-bottom:1.25rem;">請先登入或註冊帳號（不同帳號各自獨立資料）</p>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.5rem;margin-bottom:1rem;">
+        <button id="tab-login" class="btn" type="button">帳號登入</button>
+        <button id="tab-reg" class="btn btn-outline" type="button">註冊新帳號</button>
+      </div>
+      <div id="auth-msg" class="msg-box"></div>
+      <form id="login-form">
+        <div style="margin-bottom:0.75rem;"><input id="l-user" placeholder="帳號（示範：demo）" required /></div>
+        <div style="margin-bottom:1rem;"><input id="l-pass" type="password" placeholder="密碼（示範：1234）" required /></div>
+        <button class="btn" style="width:100%;" type="submit">🔐 登入系統</button>
+        <button id="demo-btn" class="btn btn-outline" style="width:100%;margin-top:0.6rem;" type="button">✨ 一鍵示範帳號登入 (demo / 1234)</button>
+      </form>
+      <form id="register-form" style="display:none;">
+        <div style="margin-bottom:0.75rem;"><input id="r-nick" placeholder="顯示暱稱" required /></div>
+        <div style="margin-bottom:0.75rem;"><input id="r-user" placeholder="設定帳號（至少3字元）" minlength="3" required /></div>
+        <div style="margin-bottom:1rem;"><input id="r-pass" type="password" placeholder="設定密碼（至少4字元）" minlength="4" required /></div>
+        <button class="btn" style="width:100%;" type="submit">📝 註冊並進入系統</button>
+      </form>
+    </div>
+  </div>
+  <script src="Main.js"></script>
+</body>
+</html>

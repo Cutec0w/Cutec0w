@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>首頁總覽 - CampusHub</title>
+  <link rel="stylesheet" href="Main.css" />
+</head>
+<body data-page="main">
+  <header class="navbar">
+    <a href="Main.html" class="brand">🎓 CampusHub 校園管家</a>
+    <nav class="nav-links">
+      <a href="Main.html" class="active">首頁</a>
+      <a href="class.html" class="">課表成績</a>
+      <a href="money.html" class="">校園記帳</a>
+      <a href="time.html" class="">時間待辦</a>
+      <a href="project.html" class="">專題簡報</a>
+      <span id="user-badge" style="font-size:0.8rem;opacity:0.8;margin:0 0.4rem;"></span>
+      <button id="theme-btn" class="btn btn-outline" type="button">🌙 切換深色</button>
+      <button id="logout-btn" class="btn btn-danger" type="button">登出</button>
+    </nav>
+  </header>
+  <main class="container">
+          <div class="card"><h1>歡迎使用 CampusHub 校園智慧管家</h1><p style="color:var(--muted);margin-top:0.4rem;">已成功登入，此處為你的專屬校園儀表板。</p></div>
+          <div id="main-summary" class="grid"></div>
+        </main>
+  <script src="Main.js"></script>
+</body>
+</html>

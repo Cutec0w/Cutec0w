@@ -1,0 +1,69 @@
+{
+  "budget": 8000,
+  "courses": [
+    {
+      "id": 1,
+      "name": "網頁前端程式設計",
+      "time": "週一 3-4",
+      "credits": 3,
+      "score": 94
+    },
+    {
+      "id": 2,
+      "name": "資料庫系統概論",
+      "time": "週三 5-6",
+      "credits": 3,
+      "score": 88
+    },
+    {
+      "id": 3,
+      "name": "校園專題實作",
+      "time": "週五 2-4",
+      "credits": 2,
+      "score": 96
+    }
+  ],
+  "transactions": [
+    {
+      "id": 101,
+      "date": "2026-12-18",
+      "type": "income",
+      "category": "生活費/打工",
+      "note": "本月生活費",
+      "amount": 8000
+    },
+    {
+      "id": 102,
+      "date": "2026-12-18",
+      "type": "expense",
+      "category": "飲食",
+      "note": "學生餐廳午餐",
+      "amount": 110
+    },
+    {
+      "id": 103,
+      "date": "2026-12-19",
+      "type": "expense",
+      "category": "書籍文具",
+      "note": "專題印製裝訂",
+      "amount": 240
+    }
+  ],
+  "tasks": [
+    {
+      "id": 201,
+      "text": "完成專題簡報 5 大章節內容",
+      "done": true
+    },
+    {
+      "id": 202,
+      "text": "測試不同帳號登入與資料獨立性",
+      "done": false
+    },
+    {
+      "id": 203,
+      "text": "打包專案並部署到 GitHub Pages",
+      "done": false
+    }
+  ]
+}
